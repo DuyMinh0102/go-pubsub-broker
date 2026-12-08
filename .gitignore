@@ -45,3 +45,7 @@ yarn-error.log*
 *.sln
 .DS_Store
 Thumbs.db
+.env
+node_modules/
+.vinxi/
+.output/
