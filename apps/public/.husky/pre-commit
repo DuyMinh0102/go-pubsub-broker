@@ -1,0 +1,5 @@
+pnpm --dir apps/public build
+
+if git diff --cached --name-only | grep -q "^apps/src/.*\.go$"; then
+  go -C apps/src vet ./...
+fi
